@@ -1,0 +1,18 @@
+streamlit==1.28.1
+python-dotenv==1.0.0
+cryptography==41.0.7
+scipy==1.11.4
+
+# Free Speech-to-Text
+openai-whisper==20231117
+
+# Free Translation
+google-translate-unofficial-api==1.0.4
+transformers==4.35.0
+
+# Free Text-to-Speech
+pyttsx3==2.90
+
+# Additional dependencies
+torch==2.1.0
+pillow==10.0.1
